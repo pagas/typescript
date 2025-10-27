@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "todo": "ts-node todo.ts",
-    "calc": "ts-node calculator.ts"
+    "calc": "ts-node calculator.ts",
+    "fetch": "ts-node fetch.ts"
   },
   "keywords": [],
   "author": "",
